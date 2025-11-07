@@ -1,0 +1,13 @@
+# OS/Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Node / tooling caches
+node_modules/
+.cache/
+
+# Python HTTP server cache
+__pycache__/
+
